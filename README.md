@@ -8,17 +8,17 @@ A lightweight service-report builder for field technicians, created by
 **Alireza Rajabi**. Turn the details of a visit into a clear, print-ready report
 without an account, a backend or a subscription.
 
-**[Open the live app](https://alirezarajabi-dev.github.io/field-report/)** ·
+**[Open the live app](https://alirezarajabi-dev.github.io/field-report/)** &nbsp;
 [فارسی](https://alirezarajabi-dev.github.io/field-report/?lang=fa)
 
 ![Field Report editor and live report preview](docs/images/desktop.png)
 
 ## From a service visit to a useful record
 
-1. **Visit** — customer, location, exact device, serial, technician and meter.
-2. **Findings** — reported issue, diagnosis, work completed and verification.
-3. **Parts & time** — materials used, references, quantities and time on site.
-4. **Handover** — outcome, next steps and completion checks.
+1. **Visit**: Customer, location, exact device, serial, technician and meter.
+2. **Findings**: Reported issue, diagnosis, work completed and verification.
+3. **Parts & time**: Materials used, references, quantities and time on site.
+4. **Handover**: Outcome, next steps and completion checks.
 
 The report updates while typing. English and Farsi include appropriate LTR/RTL
 layout, a fully localized example, and a Persian (Solar Hijri) date picker in Farsi.
@@ -42,8 +42,8 @@ project. Field Report is a separate application.
 ## Add to your home screen
 
 The dedicated **BK Forms** icon includes both BK and Forms inside the image.
-The installed app is named **Field Report**. On iPhone, use Safari → Share →
-Add to Home Screen. An older shortcut may keep its cached icon; remove that
+The installed app is named **Field Report**. On iPhone, open it in Safari, tap Share
+and choose Add to Home Screen. An older shortcut may keep its cached icon; remove that
 shortcut and add it again from the live app. Save any important draft as a JSON
 file before removing a standalone installation. Browser installation support varies;
 there is no offline cache or cloud sync.
@@ -105,4 +105,4 @@ in `fonts/`. No external font request is needed.
 
 ---
 
-Created by **Alireza Rajabi** · [alirezarajabi.com](https://alirezarajabi.com/)
+Created by **Alireza Rajabi** at [alirezarajabi.com](https://alirezarajabi.com/)
